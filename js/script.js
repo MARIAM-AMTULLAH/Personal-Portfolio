@@ -77,15 +77,14 @@ document.addEventListener("DOMContentLoaded", function () {
             const subject = document.querySelector("#subject").value.trim();
             const message = document.querySelector("#message").value.trim();
 
-            // Replace this placeholder with your real email address.
-            const recipient = "your.email@example.com";
+            const recipient = "mariamqamar96@gmail.com";
             const body = "Name: " + name + "\nEmail: " + email + "\n\n" + message;
             const mailtoLink = "mailto:" + recipient
                 + "?subject=" + encodeURIComponent(subject)
                 + "&body=" + encodeURIComponent(body);
 
             if (formStatus) {
-                formStatus.textContent = "Opening your email application. Replace the sample recipient email in contact.html and script.js first.";
+                formStatus.textContent = "Opening your email application...";
             }
 
             window.location.href = mailtoLink;

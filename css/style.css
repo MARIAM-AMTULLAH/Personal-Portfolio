@@ -476,6 +476,10 @@ html[data-theme="light"] .button-primary {
     background: linear-gradient(135deg, #047857, #0EA5E9);
 }
 
+.art-orange {
+    background: linear-gradient(135deg, #C2410C, #EAB308);
+}
+
 .art-window {
     width: 74%;
     min-height: 105px;
@@ -1041,5 +1045,24 @@ html[data-theme="light"] .button-primary {
         transition-duration: 0.01ms !important;
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
+    }
+}
+
+
+/* Two-column project grid (4 featured projects) */
+.card-grid.two-up {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 4px;
+}
+
+@media (max-width: 680px) {
+    .card-grid.two-up {
+        grid-template-columns: 1fr;
     }
 }
